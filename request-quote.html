@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Request a Quote | Empire Stump Co.</title>
+  <meta name="description" content="Request a fast stump grinding quote. Upload photos, choose service area, and we’ll get back to you quickly.">
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="canonical" href="https://empirestumpco.com/pages/request-quote.html"/>
+</head>
+<body>
+<header class="header">
+  <div class="container topbar">
+    <a class="brand" href="../index.html">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="name">Empire Stump Co.</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="service-areas.html">Service Areas</a>
+      <a href="reviews.html">Reviews</a>
+      <a class="active" href="request-quote.html">Request Quote</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="cta">
+      <a class="phone" href="tel:+15188884198">518-888-4198</a>
+      <a class="btn" href="request-quote.html">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h1>Request a quote</h1>
+      <p class="lead">Fill this out and we’ll text/call you back fast. The more detail you add, the more accurate your quote.</p>
+
+      <div class="form-wrap">
+        <form class="form" method="POST" action="FORM_ENDPOINT" data-lead-form>
+          <div class="grid-2">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" required placeholder="Your name"/>
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" required placeholder="518-888-4198" inputmode="tel"/>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="email">Email (optional)</label>
+              <input id="email" name="email" placeholder="you@email.com" inputmode="email"/>
+            </div>
+            <div>
+              <label for="type">Job type</label>
+              <select id="type" name="job_type" required>
+                <option value="Residential">Residential</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Tree Company Sub">Tree Company Sub</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="city">City / Town</label>
+              <input id="city" name="city" required placeholder="Albany / Saratoga Springs / Cobleskill…"/>
+            </div>
+            <div>
+              <label for="county">County</label>
+              <select id="county" name="county" required>
+                <option>Albany</option>
+                <option>Schenectady</option>
+                <option>Rensselaer</option>
+                <option>Saratoga</option>
+                <option>Schoharie</option>
+                <option>Montgomery</option>
+                <option>Otsego</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="count">How many stumps?</label>
+              <input id="count" name="stump_count" required placeholder="1 / 2 / 5+"/>
+            </div>
+            <div>
+              <label for="size">Approx stump size</label>
+              <input id="size" name="stump_size" placeholder="e.g., 18–24 inches"/>
+            </div>
+          </div>
+
+          <div>
+            <label for="access">Access notes</label>
+            <textarea id="access" name="access_notes" placeholder="Gate width, slope, fences, underground utilities marked, near driveway, etc."></textarea>
+          </div>
+
+          <div>
+            <label for="details">Anything else?</label>
+            <textarea id="details" name="details" placeholder="Preferred timing, pictures link, special requests, etc."></textarea>
+          </div>
+
+          <input type="hidden" name="source" value="Website quote form"/>
+
+          <button type="submit">Send request</button>
+          <p class="tiny">By submitting, you agree we can contact you via call/text about your quote.</p>
+        </form>
+
+        <aside class="panel">
+          <h3>Fastest way to get a quote</h3>
+          <ol>
+            <li>Measure the stump diameter at ground level.</li>
+            <li>Take 2–3 photos (wide + close up).</li>
+            <li>Tell us your town + how many stumps.</li>
+          </ol>
+          <div class="hr"></div>
+          <p class="muted">Prefer texting? Send photos + address to:</p>
+          <p style="margin:10px 0"><a class="btn btn-outline" href="sms:+15188884198">Text 518-888-4198</a></p>
+          <p class="tiny">(Standard messaging rates may apply.)</p>
+        </aside>
+      </div>
+
+      <p class="tiny" style="margin-top:18px">Note: Replace <strong>FORM_ENDPOINT</strong> in this file with your form provider endpoint (instructions in README).</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid-3">
+      <div>
+        <div class="brand" style="margin-bottom:10px"><span class="mark" aria-hidden="true"></span><span class="name">Empire Stump Co.</span></div>
+        <p class="muted">Stump grinding for the Capital Region, Schoharie County, and Saratoga County.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <div class="tiny"><a href="../index.html">Home</a><br><a href="services.html">Services</a><br><a href="service-areas.html">Service Areas</a><br><a href="reviews.html">Reviews</a><br><a href="contact.html">Contact</a></div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="tiny"><a href="tel:+15188884198">518-888-4198</a><br><a href="mailto:quotes@empirestumpco.com">quotes@empirestumpco.com</a></div>
+      </div>
+    </div>
+    <div class="hr"></div>
+    <div class="tiny">© <span id="y"></span> Empire Stump Co. • Cobleskill, NY</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script src="../js/main.js"></script>
+</body>
+</html>
